@@ -49,7 +49,7 @@ sudo docker run -d \
 - **--interval**: Interval in seconds to check for new images, 86400 = 1 day
 - **netdata portainer umami uptime-kuma watchtower**: List of container names to watch
 
-### one-time run
+### One-time run
 
 ```shell
 sudo docker run --rm \
