@@ -49,6 +49,31 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 sudo docker run hello-world
 ```
 
+# [Docker Compose](https://docs.docker.com/compose/)
+
+
+[Install Documentation](https://docs.docker.com/engine/install/ubuntu/)
+
+## Run this command to download the current stable release of Docker Compose:
+
+```shell
+DOCKER_CONFIG=/usr/local/lib/docker
+sudo mkdir -p $DOCKER_CONFIG/cli-plugins
+sudo curl -SL https://github.com/docker/compose/releases/download/v2.4.1/docker-compose-linux-x86_64 -o $DOCKER_CONFIG/cli-plugins/docker-compose
+```
+
+## Apply executable permissions to the binary:
+
+```shell 
+sudo chmod +x $DOCKER_CONFIG/cli-plugins/docker-compose
+```
+
+## Test the installation.
+
+```shell 
+docker compose version
+```
+
 # Nginx
 
 ## Install Nginx
